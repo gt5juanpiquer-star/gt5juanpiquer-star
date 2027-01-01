@@ -7,7 +7,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-gt5juanpiquer--star-181717?style=for-the-badge&logo=github)](https://github.com/gt5juanpiquer-star)
 [![PlayStation Vita](https://img.shields.io/badge/Platform-PS%20Vita-003791?style=for-the-badge&logo=playstation)](https://github.com/gt5juanpiquer-star)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Apóyame-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Apóyame-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/gt5juanpiqu)
 
 </div>
 
@@ -47,7 +47,7 @@ Si disfrutas de estos ports y quieres ayudar a que el desarrollo siga adelante, 
 
 <div align="center">
 
-<a href="https://buymeacoffee.com">
+<a href="https://buymeacoffee.com/gt5juanpiqu">
   <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="48">
 </a>
 
