@@ -8,7 +8,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-gt5juanpiquer--star-181717?style=for-the-badge&logo=github)](https://github.com/gt5juanpiquer-star)
 [![YouTube](https://img.shields.io/badge/YouTube-@Paikercito-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Paikercito)
 [![PlayStation Vita](https://img.shields.io/badge/Platform-PS%20Vita-003791?style=for-the-badge&logo=playstation)](https://github.com/gt5juanpiquer-star)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Apóyame-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/gt5juanpiqu)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Apóyame-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/paikercito)
 
 </div>
 
@@ -18,7 +18,7 @@
 
 | Proyecto | Estado | Descripción |
 | :--- | :---: | :--- |
-| **[Burnout 3: Takedown](https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita)** | ![Funcionando](https://img.shields.io/badge/Funcionando-brightgreen?style=flat-square) | Port no oficial de *Burnout 3: Takedown* (Xbox PAL) a PS Vita, basado en decompilación (v0.9.5). |
+| **[Burnout 3: Takedown](https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita)** | ![Funcionando](https://img.shields.io/badge/Funcionando-brightgreen?style=flat-square) ![Downloads](https://img.shields.io/github/downloads/gt5juanpiquer-star/Burnout-3-Takedown-Vita/total?style=flat-square&label=Descargas&color=blue) | Port no oficial de *Burnout 3: Takedown* (Xbox PAL) a PS Vita, basado en decompilación (v0.9.5). |
 | **Assassin's Creed 2** | ![En progreso](https://img.shields.io/badge/En%20progreso-yellow?style=flat-square) | Port nativo para PS Vita en desarrollo. |
 | **F1 Championship Edition** | ![En progreso](https://img.shields.io/badge/En%20progreso-yellow?style=flat-square) | Port nativo para PS Vita en desarrollo. |
 | **[PS Vita Hub](https://github.com/gt5juanpiquer-star/PSVitaHub)** | ![Descontinuado temporalmente](https://img.shields.io/badge/Descontinuado%20temporalmente-orange?style=flat-square) | Cliente homebrew para PS Vita (temporalmente no disponible). |
@@ -48,7 +48,7 @@ Si disfrutas de estos ports y quieres ayudar a que el desarrollo siga adelante, 
 
 <div align="center">
 
-<a href="https://buymeacoffee.com/gt5juanpiqu">
+<a href="https://buymeacoffee.com/paikercito">
   <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="48">
 </a>
 
