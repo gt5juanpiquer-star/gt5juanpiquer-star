@@ -8,7 +8,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-gt5juanpiquer--star-181717?style=for-the-badge&logo=github)](https://github.com/gt5juanpiquer-star)
 [![YouTube](https://img.shields.io/badge/YouTube-@Paikercito-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Paikercito)
 [![PlayStation Vita](https://img.shields.io/badge/Platform-PS%20Vita-003791?style=for-the-badge&logo=playstation)](https://github.com/gt5juanpiquer-star)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Apóyame-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/paikercito)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Apóyame-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/paikercito)
 
 </div>
 
@@ -48,8 +48,8 @@ Si disfrutas de estos ports y quieres ayudar a que el desarrollo siga adelante, 
 
 <div align="center">
 
-<a href="https://buymeacoffee.com/paikercito">
-  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="48">
+<a href="https://ko-fi.com/paikercito">
+  <img src="https://storage.ko-fi.com/cdn/kofi3.png?v=3" alt="Support me on Ko-fi" height="44">
 </a>
 
 </div>
