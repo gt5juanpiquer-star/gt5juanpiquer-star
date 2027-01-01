@@ -6,6 +6,7 @@
 *Developer of native ports and homebrew for PlayStation Vita*
 
 [![GitHub](https://img.shields.io/badge/GitHub-gt5juanpiquer--star-181717?style=for-the-badge&logo=github)](https://github.com/gt5juanpiquer-star)
+[![YouTube](https://img.shields.io/badge/YouTube-@Paikercito-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Paikercito)
 [![PlayStation Vita](https://img.shields.io/badge/Platform-PS%20Vita-003791?style=for-the-badge&logo=playstation)](https://github.com/gt5juanpiquer-star)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Apóyame-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/gt5juanpiqu)
 
